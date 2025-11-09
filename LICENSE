@@ -1,0 +1,115 @@
+# IGT-SDN LICENSE AGREEMENT
+
+## MIT License
+
+Copyright (c) 2025 IGT-SDN Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+## ⚠️ CRITICAL LEGAL DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 🔒 SECURITY TESTING DISCLAIMER
+
+### STRICTLY EDUCATIONAL AND AUTHORIZED USE ONLY
+
+1. **LEGAL COMPLIANCE REQUIREMENT**
+   - This tool is designed for **EDUCATIONAL PURPOSES ONLY**
+   - Use only on systems you own or have explicit written permission to test
+   - Users are solely responsible for ensuring compliance with local, state, federal, and international laws
+
+2. **PROHIBITED ACTIVITIES**
+   - Unauthorized network scanning
+   - Unauthorized penetration testing
+   - Any form of cyber attack without explicit permission
+   - Critical infrastructure testing without authorization
+   - Privacy violation activities
+
+3. **INTENDED LEGITIMATE USES**
+   - Security education and research
+   - Authorized penetration testing
+   - Personal lab environments
+   - Cybersecurity training
+   - Defensive security research
+
+4. **USER RESPONSIBILITIES**
+   - Obtain proper authorization before testing
+   - Respect privacy and data protection laws
+   - Follow responsible disclosure practices
+   - Understand and comply with applicable regulations
+
+## 📜 LICENSE TERMS SUMMARY
+
+### You ARE allowed to:
+- Use for educational purposes
+- Modify and adapt the code
+- Distribute the software
+- Use in authorized security testing
+- Contribute to the project
+
+### You are NOT allowed to:
+- Use for illegal activities
+- Conduct unauthorized testing
+- Hold authors liable for misuse
+- Remove copyright notices
+- Use for malicious purposes
+
+### You MUST:
+- Include this license in distributions
+- Maintain copyright notices
+- Accept full legal responsibility for your actions
+- Ensure authorized use only
+
+## 🌍 INTERNATIONAL COMPLIANCE
+
+Users are responsible for ensuring compliance with:
+- Computer Fraud and Abuse Act (CFAA) - USA
+- General Data Protection Regulation (GDPR) - EU
+- Data Protection Act - UK
+- Local cybersecurity laws in your jurisdiction
+- Network usage policies
+
+## 🛡️ ETHICAL USE GUIDELINES
+
+We advocate for:
+- Responsible disclosure of vulnerabilities
+- Respect for privacy and data protection
+- Authorization before testing
+- Educational advancement in cybersecurity
+- Defensive security improvements
+
+## 📞 CONTACT & RESPONSIBLE DISCLOSURE
+
+For security issues related to this tool:
+1. Do not disclose vulnerabilities publicly
+2. Contact maintainers privately
+3. Allow reasonable time for fixes
+4. Follow responsible disclosure practices
+
+## ⚖️ LEGAL STATEMENT
+
+By using this software, you acknowledge that:
+1. You have read and understood this agreement
+2. You accept full legal responsibility for your actions
+3. The authors are not liable for any misuse
+4. You will use this tool only for legitimate, authorized purposes
+5. Violation of these terms may result in legal consequences
+
+---
+
+**END OF LICENSE AGREEMENT**
+
+*Last updated: 2024*
+*IGT-SDN Project - For Educational Security Research*
